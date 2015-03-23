@@ -7,3 +7,5 @@ Welcome to the AppFactory developer wiki!. You can browse the following resource
 #### [Coding Standards and Best practices](https://github.com/wso2/product-af/wiki/Coding-Standards-and-Best-practices)
 
 #### [Configuring the IDE](https://github.com/wso2/product-af/wiki/Configuring-the-IDE)
+
+#### [GSOC Resources](https://github.com/wso2/product-af/wiki/Google-Summer-Of-Code)
