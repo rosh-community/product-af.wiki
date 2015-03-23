@@ -1,4 +1,4 @@
-Welcome to the Appfactory developer wiki!
+Welcome to the AppFactory developer wiki!. You can browse the following resources to get started on development.
 
 ####  [GitHub and Git](https://github.com/wso2/product-af/wiki/GitHub-and-Git)
 
