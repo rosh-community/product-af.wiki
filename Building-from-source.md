@@ -18,3 +18,5 @@ NOTE : you could adjust the values according to your machine memory resources.
 `cd product-af`
 
 `mvn clean install`
+
+AppFactory distribution can be found under `product-afmodules/distribution/product/target` folder, after a successful build.
