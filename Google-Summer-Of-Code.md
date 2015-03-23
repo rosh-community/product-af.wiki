@@ -23,3 +23,7 @@
 * Project timeline
 
 * If time permits
+
+# GSOC 2015 HackPad
+
+* Find the project details student conversations, FAQ from [this hackpad](https://wso2.hackpad.com/GSOC-2015-WSO2-AppFactory-J33A8JHUi1B)
