@@ -1,5 +1,3 @@
-**Mapping App Factory User Stories with Kubernetes**
-
 For the App Factory’s next release, the existing main user stories are being implemented. With the new release, kubernetes is used as the underlying container manager. This document describes what are the main user stories available and how to map those stories with kubernetes features provided with best practices.
 
 POCs were tried out to learn kubernetes concepts, map AF existing user stories to kubernetes concepts etc. You can find some of samples at  https://github.com/manjulaRathnayaka/kubernetes_samples. 
