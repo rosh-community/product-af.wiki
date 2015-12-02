@@ -44,6 +44,7 @@ Each new build generates a docker image with a new tag. Tag should reflect the c
 
 
 In rolling updates, currently deployed container is replaced with new container based on new image.
+
 ![RollingUpadate-2](https://github.com/roshancd/product-af-resources/blob/e4a47d4d6ddcf3c3511039f179eff327cc230096/RollingUpdate-2.png?raw=true)
 
 **Managing Multiple Containers in Cloud Environment**
