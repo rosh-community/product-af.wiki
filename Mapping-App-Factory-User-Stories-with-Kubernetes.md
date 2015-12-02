@@ -1,54 +1,17 @@
-	Table Of Content
-
-Mapping App Factory User Stories with Kubernetes
-Story 01 : Defining Environment
-How to Implement
-Story 02 : Building Artifacts
-User Story
-How to Implement
-Story 03 : Deploying Artifacts
-User Story
-How to Implement
-Option 1: Git Deployment Synchronizer Pattern with Recreation of Pods on Each Build
-Option 2: Git Deployment Synchronizer Pattern with Polling
-Option 3: Git Deployment Synchronizer with Pub/Sub Pattern
-Option 4: Deployment Concept with Rolling Updates (newly introduced in kubernetes)
-Summary on Deployment Options:
-Managing Multiple Containers in Cloud Environment
-Story 04 : View / Download Logs
-User Story
-How to Implement
-Story 05 : Load balancing and domain mapping.
-User Story
-How to Implement
-Story 06 : Update Application Specific Key Value Pairs
-User Story
-How to Implement
-Story 07 : Lifecycle Management Using Tagging Instances (e.g tom.com-app1-1.0.0-dev)
-User Story
-How to Implement
-
-
-
-
-
-
-
-
-Mapping App Factory User Stories with Kubernetes
+**Mapping App Factory User Stories with Kubernetes**
 
 For the App Factory’s next release, the existing main user stories are being implemented. With the new release, kubernetes is used as the underlying container manager. This document describes what are the main user stories available and how to map those stories with kubernetes features provided with best practices.
 
 POCs were tried out to learn kubernetes concepts, map AF existing user stories to kubernetes concepts etc. You can find some of samples at  https://github.com/manjulaRathnayaka/kubernetes_samples. 
 
-Story 01 : Defining Environment
+**Story 01 : Defining Environment**
 
-As an organization all the applications developed inside my organization should be isolated from other organizations.
-As an organization admin, I should be able choose runtimes(such as Tomcat 8.0.28 with Java 8 and wildFly 8.2.0.Final server) for my developers to deploy web applications. Further I should be able to view the available resource limits for above web application servers such as memory, storage and CPU units.
-As an organization admin, I should be able to choose one/more application development life cycles. As an example, for prototyping, development only life cycle is sufficient.
-(Above runtime image resource details and chosen life cycle is useful for identifying the billing requirements. Initially, free tier will consist of predefined number of tomcat containers. Applications can utilize those containers based on the deployment option AF supports.)	
+* As an organization all the applications developed inside my organization should be isolated from other organizations.
+* As an organization admin, I should be able choose runtimes(such as Tomcat 8.0.28 with Java 8 and wildFly 8.2.0.Final server) for my developers to deploy web applications. Further I should be able to view the available resource limits for above web application servers such as memory, storage and CPU units.
+* As an organization admin, I should be able to choose one/more application development life cycles. As an example, for prototyping, development only life cycle is sufficient.
+* (Above runtime image resource details and chosen life cycle is useful for identifying the billing requirements. Initially, free tier will consist of predefined number of tomcat containers. Applications can utilize those containers based on the deployment option AF supports.)	
 
-How to Implement
+**How to Implement**
 
 Terminology Mapping to Kubernetes
 Organization - wso2.com
@@ -237,3 +200,5 @@ Once a build is triggered the built artifact is added to the docker registry ass
 
 When an application version is promoted to a certain environment, the artifact will get a new “environment” label denoting the promoted environment. The environmental variable values for the newly promoted environment will be different and the application will be using the new values in its promoted runtime. The application code does not need to change since it reads the MySQL username and password values defined for the server running in the new environment using environmental variables.
 
+
+***
