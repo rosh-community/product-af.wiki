@@ -10,4 +10,4 @@ Welcome to the AppFactory developer wiki!. You can browse the following resource
 
 #### [GSOC Resources](https://github.com/wso2/product-af/wiki/Google-Summer-Of-Code)
 
-#### [GSOC Resources](https://github.com/roshancd/product-af/wiki/Mapping-App-Factory-User-Stories-with-Kubernetes)
+#### [Mapping App Factory User Stories with Kubernetes](https://github.com/roshancd/product-af/wiki/Mapping-App-Factory-User-Stories-with-Kubernetes)
