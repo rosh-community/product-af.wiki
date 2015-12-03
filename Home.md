@@ -9,3 +9,5 @@ Welcome to the AppFactory developer wiki!. You can browse the following resource
 #### [Configuring the IDE](https://github.com/wso2/product-af/wiki/Configuring-the-IDE)
 
 #### [GSOC Resources](https://github.com/wso2/product-af/wiki/Google-Summer-Of-Code)
+
+#### [GSOC Resources](https://github.com/roshancd/product-af/wiki/Mapping-App-Factory-User-Stories-with-Kubernetes)
